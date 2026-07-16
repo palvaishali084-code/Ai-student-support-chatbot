@@ -1,0 +1,159 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "general",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "good evening",
+        "is anyone there", "hey there", "howdy"
+      ],
+      "responses": [
+        "Hello! I'm the Student Support Assistant. Ask me about admissions, fees, or courses.",
+        "Hi there! How can I help you today? You can ask about admissions, fees, or courses."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "category": "general",
+      "patterns": [
+        "bye", "goodbye", "see you later", "see you", "talk to you later", "exit", "quit"
+      ],
+      "responses": [
+        "Goodbye! Feel free to come back if you have more questions.",
+        "Take care! Reach out anytime you need help."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "category": "general",
+      "patterns": [
+        "thanks", "thank you", "that helps", "thanks a lot", "appreciate it"
+      ],
+      "responses": [
+        "You're welcome! Anything else I can help with?",
+        "Happy to help! Let me know if you have more questions."
+      ]
+    },
+    {
+      "tag": "admissions_deadline",
+      "category": "admissions",
+      "patterns": [
+        "when is the admission deadline",
+        "last date to apply",
+        "application deadline",
+        "when do applications close",
+        "when can i apply"
+      ],
+      "responses": [
+        "Admissions for the upcoming semester close on August 15th. We recommend applying at least two weeks early."
+      ]
+    },
+    {
+      "tag": "admissions_requirements",
+      "category": "admissions",
+      "patterns": [
+        "what documents do i need to apply",
+        "admission requirements",
+        "what do i need for admission",
+        "eligibility criteria",
+        "how do i apply"
+      ],
+      "responses": [
+        "You'll need your high school transcripts, a valid ID, two recommendation letters, and a completed application form. You can submit these through the online admissions portal."
+      ]
+    },
+    {
+      "tag": "admissions_status",
+      "category": "admissions",
+      "patterns": [
+        "how do i check my application status",
+        "track my application",
+        "has my application been accepted",
+        "admission status"
+      ],
+      "responses": [
+        "You can check your application status by logging into the student portal and navigating to 'My Applications'."
+      ]
+    },
+    {
+      "tag": "fees_amount",
+      "category": "fees",
+      "patterns": [
+        "how much are the tuition fees",
+        "what is the fee structure",
+        "how much does it cost to study here",
+        "tuition cost",
+        "course fees"
+      ],
+      "responses": [
+        "Tuition fees vary by program, typically ranging from $2,000 to $6,000 per semester. Check the 'Fees' section of your program page for exact figures."
+      ]
+    },
+    {
+      "tag": "fees_payment",
+      "category": "fees",
+      "patterns": [
+        "how do i pay my fees",
+        "fee payment methods",
+        "can i pay fees online",
+        "payment deadline for fees",
+        "installment payment"
+      ],
+      "responses": [
+        "Fees can be paid online via the student portal using a card or bank transfer, or in person at the finance office. Installment plans are available on request."
+      ]
+    },
+    {
+      "tag": "fees_scholarship",
+      "category": "fees",
+      "patterns": [
+        "are there any scholarships",
+        "financial aid",
+        "scholarship options",
+        "how do i apply for a scholarship"
+      ],
+      "responses": [
+        "We offer merit-based and need-based scholarships. You can apply through the Financial Aid Office portal after submitting your admission application."
+      ]
+    },
+    {
+      "tag": "courses_list",
+      "category": "courses",
+      "patterns": [
+        "what courses do you offer",
+        "list of courses",
+        "available programs",
+        "what can i study"
+      ],
+      "responses": [
+        "We offer undergraduate and graduate programs in Computer Science, Business Administration, Engineering, and Design. Visit the 'Programs' page for the full list."
+      ]
+    },
+    {
+      "tag": "courses_duration",
+      "category": "courses",
+      "patterns": [
+        "how long is the course",
+        "course duration",
+        "how many years is the degree",
+        "how long does the program take"
+      ],
+      "responses": [
+        "Most undergraduate programs are 4 years, and graduate programs are typically 1-2 years, depending on the course load."
+      ]
+    },
+    {
+      "tag": "courses_switch",
+      "category": "courses",
+      "patterns": [
+        "can i switch my course",
+        "change my major",
+        "how do i change programs",
+        "switch degree program"
+      ],
+      "responses": [
+        "Yes, you can switch programs within the first semester by submitting a Program Change Request form to the academic office."
+      ]
+    }
+  ]
+}
